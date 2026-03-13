@@ -12,6 +12,7 @@ const default_center = {
 function App() {
   return (
     <div style={{ height: "900px", width: "100%" }}>
+      <h1>Navigation App</h1>
       <APIProvider apiKey={import.meta.env.VITE_GOOGLE_MAPS_API_KEY}>
         <Map
           defaultZoom={default_center.zoom}
